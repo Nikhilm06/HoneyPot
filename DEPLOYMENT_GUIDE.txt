@@ -1,0 +1,51 @@
+================================================================================
+                    HONEYPOT SYSTEM DEPLOYMENT GUIDE
+================================================================================
+
+1. PREREQUISITES
+----------------
+- Ensure Python 3.8+ is installed on the host machine.
+- Download the project folder to the target directory (e.g., C:\honeypot).
+
+2. INSTALLATION
+---------------
+Open a terminal (PowerShell or CMD) in the project folder and run:
+   
+   pip install -r requirements.txt
+
+This will install:
+- Flask (for the UI)
+- Requests (for GeoIP and Telegram)
+
+3. RUNNING THE SYSTEM
+---------------------
+You need to run TWO components:
+
+A) THE SERVER (Listens for attackers)
+   Command: python server.py
+   Default Ports: 22, 80, 8888
+
+B) THE DASHBOARD (Visualizes the data)
+   Command: python dashboard.py
+   Access: http://127.0.0.1:5000 in your browser.
+
+4. CONFIGURATION
+----------------
+All settings are located in 'config.py'. You can change:
+- Ports to monitor.
+- Telegram Bot credentials.
+- Threat scoring thresholds.
+- API security keys.
+
+5. TROUBLESHOOTING
+------------------
+- If port 22 or 80 is already in use by another service (like IIS or Apache), 
+  the server will log an error. You must stop those services or change the 
+  ports in 'config.py'.
+- Ensure your firewall allows inbound traffic on the ports you wish to monitor.
+- Database logs are stored in 'honeypot.db' and can be viewed with any 
+  SQLite browser.
+
+================================================================================
+Generated on: 2026-04-27
+================================================================================

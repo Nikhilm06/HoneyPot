@@ -1,0 +1,4 @@
+{"timestamp": "2026-04-27 01:36:02", "ip": "127.0.0.1", "country": "Local/Internal", "port": 80, "event": "connection", "data": "established", "threat_level": "low"}
+{"timestamp": "2026-04-27 01:36:02", "ip": "127.0.0.1", "country": "Local/Internal", "port": 80, "event": "http_request", "data": "response_sent", "threat_level": "low"}
+{"timestamp": "2026-04-27 01:36:02", "ip": "127.0.0.1", "country": "Local/Internal", "port": 80, "event": "connection", "data": "established", "threat_level": "low"}
+{"timestamp": "2026-04-27 01:36:02", "ip": "127.0.0.1", "country": "Local/Internal", "port": 80, "event": "http_request", "data": "response_sent", "threat_level": "low"}
